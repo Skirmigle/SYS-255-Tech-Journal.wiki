@@ -1,1 +1,1 @@
-Welcome to the SYS-255-Tech-Journal wiki!
+https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-1:-Initial-Configuration
