@@ -2,6 +2,16 @@
 
 This course uses the ProxMox portal in order to manage a network of virtual machines, The first week consisted mainly of accessing these machines through the portal and making initial configurations to the machines to tailor them to the individual students assigned IPs.
 
+## Assignments:
+
+- # Pre-Lab 1
+
+Pre-Lab 1 mainly consisted of accessing the ProxMox Suite and accessing the machines, snapshots were also taken of the machines unconfigured, original states.
+
+- # Lab 1
+
+Lab 1 mainly consisted of configuring the virtual machine network to be usable via the students assigned IP address and the class WAN. The process of achieving the configuration involved the reconfiguring of the firewall VMs IPs and the creation of a new local admin on the workstation VM.
+
 ## Research References:
 
 - No current research.
