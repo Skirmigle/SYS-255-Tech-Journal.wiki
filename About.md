@@ -1,0 +1,1 @@
+I'm Nicholas Robertson, a student at Champlain College and Risk Analysist at the Leahy Center, a cybersecurity firm in Burlington, VT. The "Skirmigle" account is mainly used for tech journals on various classes I have taken at Champlain College.
