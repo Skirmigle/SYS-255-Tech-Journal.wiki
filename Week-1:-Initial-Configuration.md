@@ -14,7 +14,7 @@ Lab 1 mainly consisted of configuring the virtual machine network to be usable v
 
 ## Research References:
 
-- No current research.
+- [Digital Citizen](https://www.digitalcitizen.life/change-ip-address-windows/): This source provided valuable information on how to set an IPv4 address for an ethernet adapter, while it did not provide the exact fix I was looking for it pointed me well in the direction of what I needed to do and provided enough insight for me to figure it out.
 
 ## Important concepts and tools:
 
