@@ -4,7 +4,7 @@ This course uses the ProxMox portal in order to manage a network of virtual mach
 
 ## Research:
 
--No current research.
+- No current research.
 
 ## Important concepts and tools:
 
@@ -14,6 +14,6 @@ This course uses the ProxMox portal in order to manage a network of virtual mach
 
 ## Important URLs:
 
-https://prox01.cyber.local
+ProxMox: https://prox01.cyber.local
 
-https://viewportal.champlain.edu/portal/webclient/#/desktop
+ViewPortal: https://viewportal.champlain.edu/portal/webclient/#/desktop
