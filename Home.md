@@ -4,7 +4,7 @@
 
 - [About](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/About)
 - [Linkedin](https://www.linkedin.com/in/nicholas-robertson-826899380/)
-- [[email | nicholas.robertson@mymail.champlain.edu]]
+- [email](mailto:nicholas.robertson@mymail.champlain.edu)
 
 ## Weekly Journals
 
