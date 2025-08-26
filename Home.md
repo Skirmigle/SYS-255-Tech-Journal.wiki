@@ -3,9 +3,9 @@
 ## Nicholas Robertson
 
 - [About](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/About)
-- [Linkedin]()
-- [email]()
+- [Linkedin](https://www.linkedin.com/in/nicholas-robertson-826899380/)
+- [email](nicholas.robertson@mymail.champlain.edu)
 
-## Weekly Reports
+## Weekly Journals
 
 - [Week 1](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-1:-Initial-Configuration)
