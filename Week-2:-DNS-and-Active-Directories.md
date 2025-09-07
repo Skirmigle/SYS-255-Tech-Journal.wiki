@@ -1,12 +1,15 @@
 ## Summary:
-
+Week 2 of the SYS 255 course primarily focused on Domain Name Services and Active Directories. On the small network of VMs which we are working with the main purpose of the assignments was to configure the Active directory and domain, as well as connect the VMs via the domain.
 
 ## Assignments:
 
-### - Lab 02:
+### - Lab 02: This assignment comprised the bulk of the workload of the week, it involved creating and configuring an active directory and domain. This involved configuring PTR files, creating domain users, and adding a device to the domain.
+
+## - A Deeper Look at DNS: 
 
 ## Research References:
 
+- [PheonixNap](https://phoenixnap.com/kb/dns-record-types): This source proved information on the various types of DNS records.
 
 ## Important concepts and tools:
 
