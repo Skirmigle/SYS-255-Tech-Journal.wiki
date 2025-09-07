@@ -11,4 +11,4 @@ This wiki to intended to journal the technical aspects of the assignments and re
 ## Weekly Journals
 
 - [Week 1: Initial Configuration](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-1:-Initial-Configuration)
-- [Week 2: ADS and DNS](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-1:-Initial-Configuration)
+- [Week 2: DNS and Active Directories](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-2:-DNS-and-Active-Directories)
