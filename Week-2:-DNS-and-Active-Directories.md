@@ -3,7 +3,7 @@
 
 ## Assignments:
 
-
+### - Lab 02:
 
 ## Research References:
 
