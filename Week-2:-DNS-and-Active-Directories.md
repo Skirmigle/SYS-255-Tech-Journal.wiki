@@ -3,7 +3,8 @@ Week 2 of the SYS 255 course primarily focused on Domain Name Services and Activ
 
 ## Assignments:
 
-### - Lab 02: This assignment comprised the bulk of the workload of the week, it involved creating and configuring an active directory and domain. This involved configuring PTR files, creating domain users, and adding a device to the domain.
+### - Lab 02: 
+This assignment comprised the bulk of the workload of the week, it involved creating and configuring an active directory and domain. This involved configuring PTR files, creating domain users, and adding a device to the domain.
 
 ## - A Deeper Look at DNS: 
 
