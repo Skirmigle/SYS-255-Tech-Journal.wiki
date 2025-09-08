@@ -3,6 +3,9 @@
 
 ## Assignments:
 
+- ### Lab 3:
+
+- ### Assignment 3:
 
 ## Research References:
 
