@@ -1,9 +1,10 @@
 ## Summary:
-
+Week 3 consisted largely of learning basic Linux and configuring dhcp. this extended to setting up a dhcp server on our VM network and connecting it to the other VMs, as well as researching basic Linux operation.
 
 ## Assignments:
 
 - ### Lab 3:
+This lab revolves around configuring a dhcp server on Linux and connecting git to the network. Assigning IPs, Users, and Privileges on a Linux console where all explored in this lab, as well as revisiting creating Domains in DNS
 
 - ### Assignment 3:
 
@@ -11,6 +12,14 @@
 
 
 ## Important concepts and tools:
+
+History: This is a Linux command that allows access to a user's command history, useful for auditing and troubleshooting.
+
+
+ssh: This is a command that allows remote access to a device from another device on the DNS.
+
+
+mkdir: This command allows you to make directories on a Linux OS.
 
 
 ## Important URLs:
