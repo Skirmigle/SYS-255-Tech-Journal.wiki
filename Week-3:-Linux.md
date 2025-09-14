@@ -10,6 +10,7 @@ This lab revolves around configuring a dhcp server on Linux and connecting git t
 
 ## Research References:
 
+[DigitalOcean](https://www.digitalocean.com/community/tutorials/linux-commands): DigitalOcean is a website which contains information on various system administration tools, this specific page address' several useful linux commands.
 
 ## Important concepts and tools:
 
