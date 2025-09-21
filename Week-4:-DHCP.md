@@ -21,6 +21,8 @@ SSH: This is a command that allows remote access to a device from another device
 
 Linux File Permissions: Linux file permissions determine who can access a file on Linux system. Any given file will have a given user and group owner, the user owner, members of the group owner and other users each have set read, write, and execute permsions.
 
+Securing SSH: 
+
 ## Important URLs:
 
 ProxMox: https://prox01.cyber.local
