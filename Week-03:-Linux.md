@@ -21,7 +21,7 @@ History: This is a Linux command that allows access to a user's command history,
 ssh: This is a command that allows remote access to a device from another device on the DNS.
 
 
-mkdir: This command allows you to make directories on a Linux OS.
+`mkdir`: This command allows you to make directories on a Linux OS.
 
 
 ## Important URLs:
