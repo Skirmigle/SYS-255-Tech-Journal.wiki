@@ -12,3 +12,5 @@ This wiki to intended to journal the technical aspects of the assignments and re
 
 - [Week 1: Initial Configuration](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-1:-Initial-Configuration)
 - [Week 2: DNS and Active Directories](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-2:-DNS-and-Active-Directories)
+- [Week 3: Linux](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-03:-Linux)
+- [Week 4: DHCP](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-04:-DHCP)
