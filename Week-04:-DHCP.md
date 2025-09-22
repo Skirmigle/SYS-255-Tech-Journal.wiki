@@ -14,15 +14,15 @@ The securing SSH lab revolved around being able to reconfigure the DHCP01 VM to 
 
 ## Research References:
 
-`Man dhcpd.conf`: this command takes you to the dhcpd.conf files manual, it was here that I found out how to set lease lengths.
+- `Man dhcpd.conf`: this command takes you to the dhcpd.conf files manual, it was here that I found out how to set lease lengths.
 
 ## Important concepts and tools:
 
-SSH: This is a command that allows remote access to a device from another device on the DNS.
+- SSH: This is a command that allows remote access to a device from another device on the DNS.
 
-Linux File Permissions: Linux file permissions determine who can access a file on Linux system. Any given file will have a given user and group owner, the user owner, members of the group owner and other users each have set read, write, and execute permissions.
+- Linux File Permissions: Linux file permissions determine who can access a file on Linux system. Any given file will have a given user and group owner, the user owner, members of the group owner and other users each have set read, write, and execute permissions.
 
-Securing SSH: to disable root login, I edited the `sshd_conf` file to change the ssh configuration settings, specifically the `PermitRootLogin` value was set to no. the difference between `/var/log/btmp` and `journalctl -u sshd` is that `/var/log/btmp` is a legacy binary file that records only failed login attempts from several services, while `journalctl -u sshd` records all log messages from the sshd service.
+- Securing SSH: to disable root login, I edited the `sshd_conf` file to change the ssh configuration settings, specifically the `PermitRootLogin` value was set to no. the difference between `/var/log/btmp` and `journalctl -u sshd` is that `/var/log/btmp` is a legacy binary file that records only failed login attempts from several services, while `journalctl -u sshd` records all log messages from the sshd service.
 
 ## Important URLs:
 
