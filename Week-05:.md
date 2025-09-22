@@ -2,10 +2,8 @@
 
 ## Assignments:
 
-- ### 
+- ### Lab 5:
 
-
-- ### 
 
 ## Research References:
 
