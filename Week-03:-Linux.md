@@ -11,17 +11,17 @@ This assignment required research into various aspects of Linux, this research w
 
 ## Research References:
 
-[DigitalOcean](https://www.digitalocean.com/community/tutorials/linux-commands): DigitalOcean is a website which contains information on various system administration tools, this specific page address' several useful Linux commands.
+- [DigitalOcean](https://www.digitalocean.com/community/tutorials/linux-commands): DigitalOcean is a website which contains information on various system administration tools, this specific page address' several useful Linux commands.
 
 ## Important concepts and tools:
 
-History: This is a Linux command that allows access to a user's command history, useful for auditing and troubleshooting.
+- History: This is a Linux command that allows access to a user's command history, useful for auditing and troubleshooting.
 
 
-ssh: This is a command that allows remote access to a device from another device on the DNS.
+- ssh: This is a command that allows remote access to a device from another device on the DNS.
 
 
-`mkdir`: This command allows you to make directories on a Linux OS.
+- `mkdir`: This command allows you to make directories on a Linux OS.
 
 
 ## Important URLs:
