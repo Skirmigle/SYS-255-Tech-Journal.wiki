@@ -3,10 +3,10 @@ Week 3 consisted largely of learning basic Linux and configuring DHCP. this exte
 
 ## Assignments:
 
-- ### Lab 3:
+### Lab 3:
 This lab revolves around configuring a DHCP server on Linux and connecting git to the network. Assigning IPs, Users, and Privileges on a Linux console where all explored in this lab, as well as revisiting creating Domains in DNS
 
-- ### Assignment 3:
+### Assignment 3:
 This assignment required research into various aspects of Linux, this research was then used to complete a quiz.
 
 ## Research References:
