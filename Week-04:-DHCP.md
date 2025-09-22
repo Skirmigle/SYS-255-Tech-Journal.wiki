@@ -3,11 +3,14 @@ Week 4 largely consisted of setting up DHCP across the network of VMs. Linux sys
 
 ## Assignments:
 
-- ### Lab 4: Lab 4 revolved around creating, configuring, and implementing DHCP on the network of VMs. Implementing DHCP involved changing configuration files, restarting and enabling system programs, and reconfiguring windows properties.
+- ### Lab 4: 
+Lab 4 revolved around creating, configuring, and implementing DHCP on the network of VMs. Implementing DHCP involved changing configuration files, restarting and enabling system programs, and reconfiguring windows properties.
 
-- ### Linux file permissions: Linux file permissions are determined by a file or directories user owner and group owner. A file or directory will have a set level of permissions for the user owner, group owners, and other users which determines an individuals level of access to the given file/directory. In this assignment we create users and groups to test assigning permissions to both.
+- ### Linux file permissions: 
+Linux file permissions are determined by a file or directories user owner and group owner. A file or directory will have a set level of permissions for the user owner, group owners, and other users which determines an individuals level of access to the given file/directory. In this assignment we create users and groups to test assigning permissions to both.
 
-- ### Securing SSH: The securing SSH lab revolved around being able to reconfigure the DHCP01 VM to not allow SSH access to the ROOT account. to do this you must edit the sshd_conf file to change the ssh configuration settings, specifically the PermitRootLogin value must be set to no.
+- ### Securing SSH: 
+The securing SSH lab revolved around being able to reconfigure the DHCP01 VM to not allow SSH access to the ROOT account. to do this you must edit the sshd_conf file to change the ssh configuration settings, specifically the PermitRootLogin value must be set to no.
 
 ## Research References:
 
