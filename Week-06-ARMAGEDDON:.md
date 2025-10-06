@@ -1,4 +1,5 @@
 ## Summary:
+This week had only one assignment, this assignment was an assessment of our understanding of the previous weeks assignments and saw us repeat all previous procedures within a short timeframe.
 
 ## Assignments:
 
