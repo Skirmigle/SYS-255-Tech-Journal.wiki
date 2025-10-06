@@ -8,11 +8,11 @@ For this assessment, all the VMs used in the previous lab were destroyed and all
 
 ## Research References:
 
--No research references.
+- No research references.
 
 ## Important concepts and tools:
 
--No new concepts or tools
+- No new concepts or tools
 
 ## Important URLs:
 
