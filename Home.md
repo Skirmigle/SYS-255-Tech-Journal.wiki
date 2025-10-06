@@ -15,4 +15,4 @@ This wiki to intended to journal the technical aspects of the assignments and re
 - [Week 3: Linux](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-03:-Linux)
 - [Week 4: DHCP](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-04:-DHCP)
 - [Week 5: ADDS](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-05:-ADDS)
-- [Week 6: ARMEGEDDON]()
+- [Week 6: ARMEGEDDON](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-06-ARMAGEDDON:)
