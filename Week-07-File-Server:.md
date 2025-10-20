@@ -7,7 +7,7 @@ This lab had us create, configure, and connect a file server to the VM network. 
 
 ## Research References:
 
-No references used
+ - ### No research references
 
 ## Important concepts and tools:
 
