@@ -15,7 +15,8 @@ In this assignment we explored several methods of logging traffic through our Ap
 - No Research References
 
 ## Important concepts and tools:
- Apache: Apache is a service that allows you to host a local webserver on a device/network.
+- Apache: 
+Apache is a service that allows you to host a local webserver on a device/network.
 
 ## Important URLs:
 
