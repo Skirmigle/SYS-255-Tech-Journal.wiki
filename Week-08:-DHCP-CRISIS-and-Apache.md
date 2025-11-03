@@ -12,8 +12,10 @@ In this lab we configured WEB01 to connect to the server and run an Apache webse
 In this assignment we explored several methods of logging traffic through our Apache webserver. Namely the rocky Log tool and its 11 feilds.
 
 ## Research References:
+- No Research References
 
 ## Important concepts and tools:
+- No Important Concepts
 
 ## Important URLs:
 
