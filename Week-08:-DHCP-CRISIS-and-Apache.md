@@ -9,7 +9,7 @@ In this surprise assignment the DHCP server was deleted and we were forced to qu
 In this lab we configured WEB01 to connect to the server and run an Apache webserver. several of the webservers configuration files were edited to create a unique webserver.
 
 - ### Apache logging
-In this assignment we explored several methods of logging traffic through our Apache webserver. Namely the rocky Log tool and its 11 feilds.
+In this assignment we explored several methods of logging traffic through our Apache webserver. Namely the rocky Log tool and its 11 fields.
 
 ## Research References:
 - No Research References
