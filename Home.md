@@ -18,4 +18,4 @@ This wiki to intended to journal the technical aspects of the assignments and re
 - [Week 6: ARMEGEDDON](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-06-ARMAGEDDON:)
 - [Week 7: File Share](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-07-File-Server:)
 - [Week 8: DHCP CRISIS and Apache](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-08:-DHCP-CRISIS-and-Apache)
-- [Week 9: Bash Scripting]()
+- [Week 9: Bash Scripting](https://github.com/Skirmigle/SYS-255-Tech-Journal/wiki/Week-09:-Bash-Scripting)
